@@ -1,4 +1,4 @@
-const id=3,title='表と「少なくとも」の確率',goal='表で目の組を調べ、反対の場合を使って確率を求めよう。',courses=['総合練習','表と反対の場合'],types=['和の表','差と大小','積の条件','少なくとも','式と条件'];
+const id=3,title='表と確率',goal='表で目の組を調べ、反対の場合を使って確率を求めよう。',courses=['総合練習','表と反対の場合'],types=['和の表','差と大小','積の条件','少なくとも','式と条件'];
 const stem='赤と青のさいころを１個ずつ投げる。';
 function diceQ(text,test,h1,h2,grid=false,whole=false,why=''){
  const cells=dice.filter(([x,y])=>test(x,y)),yes=cells.map(a=>a.join('')),n=yes.length;
